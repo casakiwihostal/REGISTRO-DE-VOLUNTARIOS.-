@@ -3,375 +3,398 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Voluntariado en Casa Kiwi Hostel · Medellín</title>
-<meta name="description" content="Postúlate como voluntario en Casa Kiwi Hostel, Provenza, Medellín. Volunteer at Casa Kiwi Hostel.">
+<title>Voluntariado en Casa Kiwi Hostel · Medellín, Colombia</title>
+<meta name="description" content="Voluntariado en Casa Kiwi Hostel, Provenza, Medellín. Volunteer at Casa Kiwi Hostel.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --naranja:#F15A3A; --kiwi:#C9DB32; --negro:#202020; --verde:#31572C; --crema:#F4EAD8;
-    --papel:#FBF6EC; --linea:#e4d8c2; --gris:#6b645a;
-  }
+  :root{--acento:#F15A3A;--kiwi:#C9DB32;--texto:#2d2d2d;--suave:#6f6f6f;--linea:#e6e6e6;--fondo:#f7f7f5;--verde:#31572C}
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;font-family:'Outfit',system-ui,sans-serif;color:var(--negro);background:var(--papel);line-height:1.5;font-size:16px}
-  h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.1;margin:0}
-  a{color:var(--naranja)}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  body{margin:0;font-family:'Nunito Sans',system-ui,sans-serif;color:var(--texto);background:#fff;font-size:16px;line-height:1.55}
+  a{color:var(--acento)}
+  h1,h2,h3{margin:0;line-height:1.2}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
   [data-lang]{display:none}
-  body.es [data-lang=es], body.en [data-lang=en]{display:revert}
+  body.es [data-lang=es],body.en [data-lang=en]{display:revert}
 
-  /* top bar */
-  .top{position:sticky;top:0;z-index:20;background:var(--negro);color:var(--crema)}
-  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
-  .marca{font-family:'Fraunces',serif;font-weight:800;letter-spacing:.04em;font-size:17px}
-  .marca b{color:var(--naranja)}
-  .idioma{display:flex;border:1px solid #555;border-radius:999px;overflow:hidden}
-  .idioma button{background:none;border:0;color:var(--crema);font:600 13px 'Outfit';padding:6px 12px;cursor:pointer}
-  .idioma button.on{background:var(--kiwi);color:var(--negro)}
+  header.top{border-bottom:1px solid var(--linea);background:#fff;position:sticky;top:0;z-index:30}
+  header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .logo{font-weight:800;letter-spacing:.03em;font-size:18px}
+  .logo b{color:var(--acento)}
+  .idioma{display:flex;gap:4px}
+  .idioma button{border:1px solid var(--linea);background:#fff;border-radius:6px;padding:5px 10px;font:700 13px 'Nunito Sans';cursor:pointer;color:var(--suave)}
+  .idioma button.on{border-color:var(--texto);color:var(--texto)}
 
-  /* hero */
-  .hero{background:var(--naranja);color:var(--negro);position:relative;overflow:hidden}
-  .hero .wrap{padding:56px 20px 64px;display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:center}
-  .hero h1{font-size:clamp(38px,6vw,68px);font-weight:800}
-  .hero h1 em{font-style:normal;background:var(--kiwi);padding:0 .15em}
-  .hero p.lead{font-size:19px;max-width:34ch;margin:18px 0 26px}
-  .cta{display:inline-block;background:var(--negro);color:var(--crema);text-decoration:none;font-weight:600;padding:14px 22px;border-radius:999px}
-  .cta:hover{background:var(--verde)}
-  .senal{justify-self:center;width:min(260px,70vw);aspect-ratio:1;transform:rotate(45deg);background:var(--kiwi);border:10px solid var(--negro);border-radius:22px;display:grid;place-items:center;box-shadow:12px 12px 0 rgba(0,0,0,.18)}
-  .senal div{transform:rotate(-45deg);text-align:center;font-family:'Fraunces',serif;font-weight:800;font-size:22px;line-height:1.05}
-  .senal small{display:block;font:600 12px 'Outfit';letter-spacing:.12em;margin-top:6px}
-  .datos{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-  .datos span{background:rgba(32,32,32,.1);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:500}
+  /* galería */
+  .galeria{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:8px;margin:20px 0 0;border-radius:14px;overflow:hidden;position:relative}
+  .galeria img{width:100%;height:100%;object-fit:cover;display:block;cursor:pointer;transition:filter .15s}
+  .galeria img:hover{filter:brightness(.9)}
+  .galeria img:first-child{grid-row:1/3}
+  .verfotos{position:absolute;right:14px;bottom:14px;background:#fff;border:1px solid var(--texto);border-radius:8px;padding:7px 14px;font:700 14px 'Nunito Sans';cursor:pointer}
 
-  section{padding:56px 0}
-  .titulo{display:flex;align-items:baseline;gap:14px;margin-bottom:26px;flex-wrap:wrap}
-  .titulo h2{font-size:clamp(28px,4vw,40px)}
-  .titulo p{margin:0;color:var(--gris)}
+  .cabecera{padding:22px 0 18px;border-bottom:1px solid var(--linea)}
+  .cabecera h1{font-size:30px;font-weight:800}
+  .cabecera .lugar{color:var(--suave);margin-top:4px}
+  .cabecera .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .tag{font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;background:var(--fondo);border:1px solid var(--linea)}
 
-  /* oferta */
-  .oferta{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-  .oferta div{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:16px}
-  .oferta b{display:block;margin-bottom:4px}
-  .oferta div span{color:var(--gris);font-size:14px}
-  .req{margin-top:18px;background:var(--crema);border-radius:14px;padding:16px 18px;font-size:15px}
+  .cuerpo{display:grid;grid-template-columns:1fr 360px;gap:40px;padding:28px 0 60px;align-items:start}
+  section.bloque{padding:26px 0;border-bottom:1px solid var(--linea)}
+  section.bloque:first-child{padding-top:0}
+  section.bloque h2{font-size:21px;font-weight:800;margin-bottom:16px}
 
   /* vacantes */
-  .filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-  .filtros button{border:1.5px solid var(--negro);background:none;border-radius:999px;padding:6px 14px;font:500 14px 'Outfit';cursor:pointer}
-  .filtros button.on{background:var(--negro);color:var(--crema)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px}
-  .card{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;position:relative}
-  .card .emoji{font-size:30px}
-  .card h3{font-size:22px}
-  .chips{display:flex;flex-wrap:wrap;gap:6px}
-  .chips span{font-size:13px;font-weight:500;background:var(--crema);border-radius:999px;padding:4px 10px}
-  .chips span.dest{background:var(--kiwi)}
-  .card p{margin:0;font-size:15px}
-  .card ul{margin:0;padding-left:18px;font-size:14px;color:#3d3832}
-  .card .nota{font-size:13px;background:#fff4d6;border-radius:10px;padding:8px 10px}
-  .card button{margin-top:auto;align-self:flex-start;background:var(--naranja);color:#fff;border:0;border-radius:999px;padding:11px 18px;font:600 15px 'Outfit';cursor:pointer}
-  .card button:hover{background:var(--negro)}
+  .vacantes{display:grid;gap:10px}
+  .vac{display:flex;gap:14px;align-items:center;border:1.5px solid var(--linea);border-radius:12px;padding:14px 16px;cursor:pointer;background:#fff;text-align:left;font:inherit;color:inherit;width:100%}
+  .vac:hover{border-color:#bdbdbd}
+  .vac.on{border-color:var(--acento);box-shadow:0 0 0 1px var(--acento)}
+  .vac .ico{font-size:26px;width:44px;height:44px;border-radius:10px;background:var(--fondo);display:grid;place-items:center;flex:none}
+  .vac b{display:block;font-size:16px}
+  .vac small{color:var(--suave);font-size:13px}
+  .detalle{margin-top:18px;background:var(--fondo);border-radius:12px;padding:18px}
+  .detalle h3{font-size:18px;margin-bottom:6px}
+  .detalle .skills{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
+  .detalle .skills span{background:#fff;border:1px solid var(--linea);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700}
+  .detalle p{margin:0}
+  .detalle .nota{margin-top:12px;font-size:14px;background:#fff4d6;border-radius:8px;padding:8px 10px}
 
-  /* formulario */
-  #formulario{background:var(--negro);color:var(--crema)}
-  #formulario .titulo p{color:#bdb3a3}
-  form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  /* oferta */
+  .oferta{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 26px}
+  .oferta div{display:flex;gap:12px}
+  .oferta .i{font-size:22px;width:28px;flex:none}
+  .oferta b{display:block;font-size:15px}
+  .oferta span{color:var(--suave);font-size:14px}
+  .req{display:grid;gap:10px}
+  .req div{display:flex;gap:12px;font-size:15px}
+  .req .i{width:28px;font-size:20px}
+
+  /* tarjeta lateral */
+  .lateral{position:sticky;top:80px;border:1px solid var(--linea);border-radius:14px;padding:22px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+  .lateral .t{font-size:13px;color:var(--suave);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+  .lateral h3{font-size:19px;margin:4px 0 12px}
+  .lateral ul{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px;font-size:15px}
+  .btn{display:block;width:100%;text-align:center;background:var(--acento);color:#fff;border:0;border-radius:10px;padding:14px;font:800 16px 'Nunito Sans';cursor:pointer}
+  .btn:hover{background:#d9472a}
+  .lateral .wa{display:block;text-align:center;margin-top:12px;font-size:14px;color:var(--suave)}
+
+  /* modal formulario y fotos */
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:50;overflow:auto;padding:30px 14px}
+  .modal.abierto{display:block}
+  .caja{background:#fff;max-width:680px;margin:0 auto;border-radius:16px;padding:26px;position:relative}
+  .cerrar{position:absolute;right:14px;top:12px;border:0;background:none;font-size:28px;cursor:pointer;color:var(--suave)}
+  .caja h2{font-size:22px;margin-bottom:4px}
+  .caja .sub{color:var(--suave);margin-bottom:18px}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   .full{grid-column:1/-1}
-  label{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
-  label i{color:var(--kiwi);font-style:normal}
-  input,select,textarea{width:100%;font:16px 'Outfit';padding:12px 14px;border-radius:10px;border:1.5px solid #4a4540;background:#2b2926;color:var(--crema)}
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--kiwi)}
-  textarea{min-height:92px;resize:vertical}
-  .bloque{grid-column:1/-1;border-top:1px solid #3d3935;padding-top:18px;margin-top:4px}
-  .bloque h3{font-size:22px;color:var(--kiwi);margin-bottom:4px}
-  .bloque p{margin:0 0 6px;color:#bdb3a3;font-size:14px}
-  #preguntas{display:grid;gap:16px}
-  .check{display:flex;gap:10px;align-items:flex-start;font-size:14px}
-  .check input{width:auto;margin-top:3px}
-  .enviar{background:var(--kiwi);color:var(--negro);border:0;border-radius:999px;padding:15px 26px;font:600 17px 'Outfit';cursor:pointer}
-  .enviar:disabled{opacity:.5;cursor:wait}
-  .msg{padding:14px 16px;border-radius:12px;font-size:15px}
-  .msg.err{background:#5a1f15;color:#ffd9cf}
-  .ok{background:var(--kiwi);color:var(--negro);border-radius:18px;padding:28px;display:none}
-  .ok h3{font-size:30px;margin-bottom:8px}
-  .ok a.cta{margin-top:14px}
-  footer{padding:28px 0;font-size:14px;color:var(--gris)}
+  label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
+  label i{color:var(--acento);font-style:normal}
+  input,select,textarea{width:100%;font:15px 'Nunito Sans';padding:11px 12px;border:1.5px solid var(--linea);border-radius:9px;background:#fff;color:var(--texto)}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acento)}
+  textarea{min-height:84px;resize:vertical}
+  .sep{grid-column:1/-1;border-top:1px solid var(--linea);padding-top:14px;font-weight:800}
+  #preguntas{grid-column:1/-1;display:grid;gap:14px}
+  .check{display:flex;gap:10px;font-size:14px}
+  .check input{width:auto}
+  .msg{background:#fde8e3;color:#8a2a17;border-radius:8px;padding:10px 12px;font-size:14px}
+  .ok{display:none;text-align:center;padding:20px 0}
+  .ok h2{font-size:26px}
+  .ok .btn{display:inline-block;width:auto;padding:13px 24px;margin-top:14px;text-decoration:none}
+  .fotosgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:1000px;margin:0 auto}
+  .fotosgrid img{width:100%;border-radius:8px;display:block}
+  #modalFotos .cerrar{position:fixed;color:#fff;right:20px;top:14px;font-size:34px}
 
-  @media (max-width:760px){
-    .hero .wrap{grid-template-columns:1fr;padding:40px 20px 48px}
-    .senal{display:none}
+  footer{border-top:1px solid var(--linea);padding:24px 0;color:var(--suave);font-size:14px}
+
+  @media (max-width:860px){
+    .cuerpo{grid-template-columns:1fr}
+    .lateral{position:static}
+    .galeria{grid-template-columns:1fr 1fr;grid-template-rows:220px 120px}
+    .galeria img:first-child{grid-column:1/3;grid-row:auto}
+    .galeria img:nth-child(n+4){display:none}
+    .oferta{grid-template-columns:1fr}
     form{grid-template-columns:1fr}
+    .fotosgrid{grid-template-columns:1fr}
   }
 </style>
 </head>
 <body class="es">
 
-<div class="top"><div class="wrap">
-  <div class="marca">CASA <b>KIWI</b> HOSTEL</div>
+<header class="top"><div class="wrap">
+  <div class="logo">CASA <b>KIWI</b> HOSTEL</div>
   <div class="idioma"><button data-set="es" class="on">ES</button><button data-set="en">EN</button></div>
-</div></div>
-
-<header class="hero"><div class="wrap">
-  <div>
-    <h1 data-lang="es">Voluntariado en <em>Casa Kiwi</em>, Medellín</h1>
-    <h1 data-lang="en">Volunteer at <em>Casa Kiwi</em>, Medellín</h1>
-    <p class="lead" data-lang="es">Vive Medellín como un local: trabaja unas horas a la semana con nosotros a cambio de alojamiento, desayuno y una comunidad de viajeros de todo el mundo.</p>
-    <p class="lead" data-lang="en">Live Medellín like a local: help us a few hours a week in exchange for accommodation, breakfast and a community of travelers from all over the world.</p>
-    <a class="cta" href="#vacantes"><span data-lang="es">Ver vacantes →</span><span data-lang="en">See positions →</span></a>
-    <div class="datos">
-      <span data-lang="es">📍 Provenza, El Poblado</span><span data-lang="en">📍 Provenza, El Poblado</span>
-      <span data-lang="es">🥝 Desde 2005</span><span data-lang="en">🥝 Since 2005</span>
-      <span data-lang="es">🏊 Piscina y terraza</span><span data-lang="en">🏊 Pool & terrace</span>
-    </div>
-  </div>
-  <div class="senal"><div>CASA<br>KIWI<small>MEDELLÍN</small></div></div>
 </div></header>
 
-<section><div class="wrap">
-  <div class="titulo">
-    <h2 data-lang="es">Lo que ofrecemos</h2><h2 data-lang="en">What we offer</h2>
-    <p data-lang="es">Igual para todas las vacantes, salvo donde se indique.</p><p data-lang="en">Same for every position unless stated.</p>
-  </div>
-  <div class="oferta">
-    <div><b data-lang="es">🛏️ Alojamiento</b><b data-lang="en">🛏️ Accommodation</b><span data-lang="es">Cama en habitación compartida (el Líder de equipo tiene habitación privada).</span><span data-lang="en">Bed in a shared room (Team Leader gets a private room).</span></div>
-    <div><b data-lang="es">🍳 Desayuno</b><b data-lang="en">🍳 Breakfast</b><span data-lang="es">Todos los días, y uso de la cocina equipada.</span><span data-lang="en">Every day, plus use of the equipped kitchen.</span></div>
-    <div><b data-lang="es">💻 Internet y coworking</b><b data-lang="en">💻 Internet & coworking</b><span data-lang="es">Internet de alta velocidad y espacio de trabajo.</span><span data-lang="en">High-speed internet and a workspace.</span></div>
-    <div><b data-lang="es">🎉 Gratis</b><b data-lang="en">🎉 Free</b><span data-lang="es">Fiestas, eventos, pub crawls, tours, excursiones, tragos y lavandería.</span><span data-lang="en">Parties, events, pub crawls, tours, excursions, drinks and laundry.</span></div>
-    <div><b data-lang="es">🧘 Clases</b><b data-lang="en">🧘 Classes</b><span data-lang="es">Yoga, danza, idiomas y terapias holísticas.</span><span data-lang="en">Yoga, dance, languages and holistic therapies.</span></div>
-    <div><b data-lang="es">🏷️ Descuentos</b><b data-lang="en">🏷️ Discounts</b><span data-lang="es">En fiestas, tragos y tours.</span><span data-lang="en">On parties, drinks and tours.</span></div>
-  </div>
-  <div class="req">
-    <span data-lang="es"><b>Requisitos:</b> inglés o español intermedio (uno de los dos) · entre 18 y 50 años · se aceptan parejas y amigos · todas las nacionalidades.</span>
-    <span data-lang="en"><b>Requirements:</b> intermediate English or Spanish (one of them) · 18 to 50 years old · couples and friends welcome · all nationalities.</span>
-  </div>
-</div></section>
+<main class="wrap">
+  <div class="galeria" id="galeria"></div>
 
-<section id="vacantes" style="padding-top:0"><div class="wrap">
-  <div class="titulo">
-    <h2 data-lang="es">Vacantes</h2><h2 data-lang="en">Positions</h2>
-    <p data-lang="es">Elige una y toca “Postularme”.</p><p data-lang="en">Pick one and tap “Apply”.</p>
-  </div>
-  <div class="filtros" id="filtros"></div>
-  <div class="grid" id="grid"></div>
-</div></section>
-
-<section id="formulario"><div class="wrap">
-  <div class="titulo">
-    <h2 data-lang="es">Postúlate</h2><h2 data-lang="en">Apply</h2>
-    <p data-lang="es">Te respondemos por WhatsApp en pocos días.</p><p data-lang="en">We'll reply on WhatsApp within a few days.</p>
-  </div>
-
-  <form id="form" novalidate>
-    <div class="full">
-      <label><span data-lang="es">Vacante</span><span data-lang="en">Position</span> <i>*</i></label>
-      <select id="vacante" required></select>
+  <div class="cabecera">
+    <h1 data-lang="es">Voluntariado en Casa Kiwi Hostel</h1>
+    <h1 data-lang="en">Volunteer at Casa Kiwi Hostel</h1>
+    <div class="lugar">📍 Provenza, El Poblado · Medellín, Colombia</div>
+    <div class="tags">
+      <span class="tag" data-lang="es">Hostal</span><span class="tag" data-lang="en">Hostel</span>
+      <span class="tag" data-lang="es">Desde 2005</span><span class="tag" data-lang="en">Since 2005</span>
+      <span class="tag" data-lang="es">Piscina y terraza</span><span class="tag" data-lang="en">Pool & terrace</span>
     </div>
-    <div><label><span data-lang="es">Nombre</span><span data-lang="en">First name</span> <i>*</i></label><input id="nombre" maxlength="120" required autocomplete="given-name"></div>
-    <div><label><span data-lang="es">Apellido</span><span data-lang="en">Last name</span> <i>*</i></label><input id="apellido" maxlength="120" required autocomplete="family-name"></div>
-    <div><label><span data-lang="es">País</span><span data-lang="en">Country</span> <i>*</i></label><input id="pais" maxlength="80" required autocomplete="country-name"></div>
-    <div><label><span data-lang="es">Género</span><span data-lang="en">Gender</span></label>
-      <select id="genero"><option value="">—</option><option value="Femenino">Femenino · Female</option><option value="Masculino">Masculino · Male</option><option value="Otro">Otro · Other</option></select></div>
-    <div><label><span data-lang="es">Correo</span><span data-lang="en">Email</span> <i>*</i></label><input id="correo" type="email" maxlength="200" required autocomplete="email"></div>
-    <div><label><span data-lang="es">WhatsApp con código del país</span><span data-lang="en">WhatsApp with country code</span> <i>*</i></label><input id="telefono" type="tel" maxlength="40" placeholder="+44 7400 123456" required autocomplete="tel"></div>
-    <div><label><span data-lang="es">Fecha de llegada</span><span data-lang="en">Arrival date</span> <i>*</i></label><input id="llegada" type="date" required></div>
-    <div><label><span data-lang="es">Fecha de salida</span><span data-lang="en">Departure date</span> <i>*</i></label><input id="salida" type="date" required></div>
-    <div class="full"><label><span data-lang="es">Enlace a tu Instagram, portafolio o perfil de Worldpackers (opcional)</span><span data-lang="en">Link to your Instagram, portfolio or Worldpackers profile (optional)</span></label><input id="enlace" type="url" maxlength="500" placeholder="https://"></div>
-    <div class="full"><label><span data-lang="es">Idiomas que hablas y nivel</span><span data-lang="en">Languages you speak and level</span> <i>*</i></label><input id="idiomas" maxlength="300" required placeholder="Español nativo, English B2…"></div>
+  </div>
 
-    <div class="bloque">
-      <h3 id="bloqueTitulo"></h3>
-      <p data-lang="es">Preguntas de esta vacante. Responde con calma: es lo primero que leemos.</p>
-      <p data-lang="en">Questions for this position. Take your time: it's the first thing we read.</p>
-      <div id="preguntas"></div>
+  <div class="cuerpo">
+    <div>
+      <section class="bloque">
+        <h2 data-lang="es">Vacantes</h2><h2 data-lang="en">Positions</h2>
+        <div class="vacantes" id="vacantes"></div>
+        <div class="detalle" id="detalle"></div>
+      </section>
+
+      <section class="bloque">
+        <h2 data-lang="es">Lo que ofrecemos</h2><h2 data-lang="en">What we offer</h2>
+        <div class="oferta" id="oferta"></div>
+      </section>
+
+      <section class="bloque">
+        <h2 data-lang="es">Requisitos</h2><h2 data-lang="en">Requirements</h2>
+        <div class="req">
+          <div><span class="i">🗣️</span><span data-lang="es">Inglés intermedio o español intermedio (se requiere uno de los dos)</span><span data-lang="en">Intermediate English or intermediate Spanish (one of them is required)</span></div>
+          <div><span class="i">🎂</span><span data-lang="es">Edad: de 18 a 50 años</span><span data-lang="en">Age: 18 to 50</span></div>
+          <div><span class="i">👫</span><span data-lang="es">Se aceptan parejas y amigos</span><span data-lang="en">Couples and friends accepted</span></div>
+          <div><span class="i">🌎</span><span data-lang="es">Sin restricción de región</span><span data-lang="en">No region restrictions</span></div>
+        </div>
+      </section>
     </div>
 
-    <div class="full check"><input type="checkbox" id="acepto" required>
-      <label for="acepto" style="margin:0"><span data-lang="es">Acepto que Casa Kiwi guarde estos datos para revisar mi postulación y contactarme.</span><span data-lang="en">I agree that Casa Kiwi stores this information to review my application and contact me.</span></label></div>
-    <input id="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-    <div class="full" id="error"></div>
-    <div class="full"><button class="enviar" id="btnEnviar" type="submit"><span data-lang="es">Enviar postulación</span><span data-lang="en">Send application</span></button></div>
-  </form>
-
-  <div class="ok" id="ok">
-    <h3 data-lang="es">¡Gracias! 🥝</h3><h3 data-lang="en">Thank you! 🥝</h3>
-    <p data-lang="es">Recibimos tu postulación. Para agilizar, escríbenos por WhatsApp diciendo que te postulaste por la web.</p>
-    <p data-lang="en">We got your application. To speed things up, send us a WhatsApp message saying you applied on the website.</p>
-    <a class="cta" id="waLink" href="https://wa.me/573105511437" target="_blank" rel="noopener">WhatsApp +57 310 551 1437</a>
+    <aside class="lateral">
+      <div class="t" data-lang="es">Vacante elegida</div><div class="t" data-lang="en">Selected position</div>
+      <h3 id="latTitulo"></h3>
+      <ul id="latDatos"></ul>
+      <button class="btn" id="abrirForm"><span data-lang="es">Postularme</span><span data-lang="en">Apply</span></button>
+      <span class="wa" data-lang="es">¿Dudas? WhatsApp +57 310 551 1437</span>
+      <span class="wa" data-lang="en">Questions? WhatsApp +57 310 551 1437</span>
+    </aside>
   </div>
-</div></section>
+</main>
 
 <footer><div class="wrap">Casa Kiwi Hostel · Carrera 36 #7-10, Provenza, El Poblado, Medellín · WhatsApp +57 310 551 1437</div></footer>
+
+<!-- Formulario -->
+<div class="modal" id="modalForm"><div class="caja">
+  <button class="cerrar" data-cerrar>&times;</button>
+  <div id="formWrap">
+    <h2 id="formTitulo"></h2>
+    <div class="sub" data-lang="es">Llena tus datos y responde las preguntas de la vacante.</div>
+    <div class="sub" data-lang="en">Fill in your details and answer the position's questions.</div>
+    <form id="form" novalidate>
+      <div class="full"><label><span data-lang="es">Vacante</span><span data-lang="en">Position</span> <i>*</i></label><select id="vacante"></select></div>
+      <div><label><span data-lang="es">Nombre</span><span data-lang="en">First name</span> <i>*</i></label><input id="nombre" maxlength="120" autocomplete="given-name"></div>
+      <div><label><span data-lang="es">Apellido</span><span data-lang="en">Last name</span> <i>*</i></label><input id="apellido" maxlength="120" autocomplete="family-name"></div>
+      <div><label><span data-lang="es">País</span><span data-lang="en">Country</span> <i>*</i></label><input id="pais" maxlength="80" autocomplete="country-name"></div>
+      <div><label><span data-lang="es">Género</span><span data-lang="en">Gender</span></label><select id="genero"><option value="">—</option><option value="Femenino">Femenino · Female</option><option value="Masculino">Masculino · Male</option><option value="Otro">Otro · Other</option></select></div>
+      <div><label><span data-lang="es">Correo</span><span data-lang="en">Email</span> <i>*</i></label><input id="correo" type="email" maxlength="200" autocomplete="email"></div>
+      <div><label><span data-lang="es">WhatsApp con código del país</span><span data-lang="en">WhatsApp with country code</span> <i>*</i></label><input id="telefono" type="tel" maxlength="40" placeholder="+44 7400 123456" autocomplete="tel"></div>
+      <div><label><span data-lang="es">Llegada</span><span data-lang="en">Arrival</span> <i>*</i></label><input id="llegada" type="date"></div>
+      <div><label><span data-lang="es">Salida</span><span data-lang="en">Departure</span> <i>*</i></label><input id="salida" type="date"></div>
+      <div class="full"><label><span data-lang="es">Idiomas que hablas y nivel</span><span data-lang="en">Languages you speak and level</span> <i>*</i></label><input id="idiomas" maxlength="300" placeholder="Español nativo, English B2…"></div>
+      <div class="full"><label><span data-lang="es">Instagram, portafolio o perfil de Worldpackers (opcional)</span><span data-lang="en">Instagram, portfolio or Worldpackers profile (optional)</span></label><input id="enlace" type="url" maxlength="500" placeholder="https://"></div>
+      <div class="sep"><span data-lang="es">Preguntas de la vacante</span><span data-lang="en">Position questions</span></div>
+      <div id="preguntas"></div>
+      <div class="full check"><input type="checkbox" id="acepto"><label for="acepto" style="font-weight:400;margin:0"><span data-lang="es">Acepto que Casa Kiwi guarde estos datos para revisar mi postulación y contactarme.</span><span data-lang="en">I agree that Casa Kiwi stores this information to review my application and contact me.</span></label></div>
+      <input id="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <div class="full" id="error"></div>
+      <div class="full"><button class="btn" id="btnEnviar" type="submit"><span data-lang="es">Enviar postulación</span><span data-lang="en">Send application</span></button></div>
+    </form>
+  </div>
+  <div class="ok" id="ok">
+    <h2 data-lang="es">¡Postulación enviada! 🥝</h2><h2 data-lang="en">Application sent! 🥝</h2>
+    <p data-lang="es">Para agilizar, escríbenos por WhatsApp diciendo que te postulaste por la web.</p>
+    <p data-lang="en">To speed things up, message us on WhatsApp saying you applied on the website.</p>
+    <a class="btn" id="waLink" href="https://wa.me/573105511437" target="_blank" rel="noopener">WhatsApp +57 310 551 1437</a>
+  </div>
+</div></div>
+
+<!-- Todas las fotos -->
+<div class="modal" id="modalFotos"><button class="cerrar" data-cerrar>&times;</button><div class="fotosgrid" id="fotosgrid"></div></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
 const SUPABASE_URL = 'https://pvsoiceyokivvvwpevqm.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_pOGjwwWM6-EB-REooO3N4w_7oHSrdYe';
 
-// Común a todas: por qué Casa Kiwi
+// Fotos de Casa Kiwi publicadas en Hostelworld
+const FOTOS = ['wl8qtm74skrah683qpb1','jpfyqksw3ppm10z3zk16','geg0wfgoujhc6ayj8lym','dxncddlxebcztnnz7cvl','xsytlgmee0vog441znlk',
+  'btqsuqkofcpwdrgxugtx','7','pxrgjnsxowomgixvl9be','aw0vheijp6iwsych2d6u','ai3gqvnavqu6jc23vuef','l3loaisbfoooa2nki5ag','u1kuexdn15sequt03muk',
+  'walgkgdmysqnskocyhnf','h37bcdxywuqnbgoyeylv','fxiag887ah9xrkiuldfh','u4yuvfxwpfnrghindowc'];
+const foto = (id, w) => `https://a.hwstatic.com/image/upload/f_auto,q_auto,w_${w},c_limit/propertyimages/1/12231/${id}.jpg`;
+
+// Oferta: igual que en Worldpackers
+const OFERTA = [
+  {i:'🛏️', t:{es:'Alojamiento',en:'Accommodation'}, d:{es:'Habitación compartida',en:'Shared room'}},
+  {i:'🍳', t:{es:'Comidas',en:'Meals'}, d:{es:'Desayuno',en:'Breakfast'}},
+  {i:'💻', t:{es:'Trabajo remoto',en:'Remote work'}, d:{es:'Internet de alta velocidad · Espacio de trabajo dedicado',en:'High-speed internet · Dedicated workspace'}},
+  {i:'🏷️', t:{es:'Descuentos',en:'Discounts'}, d:{es:'En fiestas, tragos y tours',en:'On parties, drinks and tours'}},
+  {i:'🎉', t:{es:'Gratis',en:'Free'}, d:{es:'Lavandería, tours, excursiones, tragos, fiestas, eventos y pub crawls',en:'Laundry, tours, excursions, drinks, parties, events and pub crawls'}},
+  {i:'🧘', t:{es:'Clases',en:'Classes'}, d:{es:'Yoga, danza, idiomas y terapias holísticas',en:'Yoga, dance, languages and holistic therapies'}},
+  {i:'🍽️', t:{es:'Extra',en:'Extra'}, d:{es:'Uso de nuestra cocina equipada',en:'Use of our equipped kitchen'}}
+];
+
 const Q_PORQUE = {es:'¿Por qué quieres ser voluntario en Casa Kiwi y qué te emociona de Medellín?', en:'Why would you like to volunteer at Casa Kiwi, and what excites you about Medellín?'};
 
 const VACANTES = [
-  {id:'bar', area:'Bar', emoji:'🍹', grupo:'operacion',
-   titulo:{es:'Bar y cocina', en:'Bar & kitchen'},
-   turno:{h:26, libres:3, min:{es:'Mínimo 1 mes', en:'1 month minimum'}},
-   desc:{es:'Atiende nuestros dos bares (primer piso y rooftop), recibe a los huéspedes y ayúdanos a crear una experiencia mochilera que recuerden toda la vida.', en:'Run our two bars (ground floor and rooftop), welcome guests and help create a backpacker experience they will remember for life.'},
-   tareas:{es:['Turnos de bar: tragos, bebidas de bienvenida, noches de fiesta','Reponer y llevar inventario','Ayuda en cocina y limpieza de la cocina','Información de tours para huéspedes'], en:['Bar shifts: drinks, welcome drinks, party nights','Restocking and inventory','Kitchen help and kitchen cleaning','Tour information for guests']},
+  {id:'bar', area:'Bar', emoji:'🍹', h:26, libres:3, min:{es:'30 días',en:'30 days'},
+   titulo:{es:'Bar y cocina',en:'Bar & kitchen'}, skills:{es:['Mano de cocina','Bartending'],en:['Kitchen help','Bartending']},
+   desc:{es:'Bartending, hospitalidad, juegos, actividades y tours. Las tareas van desde recibir a los huéspedes y ayudarlos a instalarse, servir bebidas de bienvenida y hacer turnos en nuestros dos bares, hasta reponer, llevar inventario y dar información de tours. Ayúdanos a crear una experiencia mochilera que los viajeros recuerden toda la vida.',
+         en:'Bartending. Hospitality. Games / activities / tours. Hostel/bar management. Tasks can range from welcoming guests and helping them get settled, providing welcome drinks and working shifts at both bars, to restocking, taking inventory and providing tour information for guests. Help create a backpacking experience that travelers will remember for the rest of their lives.'},
    preguntas:[
      {es:'¿Tienes experiencia en bares, cocinas o restaurantes? Cuéntanos.', en:'Do you have experience in bars, kitchens or restaurants? Tell us about it.'},
      {es:'¿Qué tragos o cócteles sabes preparar? ¿Algún plato que te salga bien?', en:"Which drinks or cocktails can you prepare? Any dishes you're good at?"},
      {es:'¿Te sientes cómodo con turnos de noche, un bar lleno y noches de fiesta?', en:'Are you comfortable with night shifts, a busy bar and party nights?'},
      {es:'¿Cómo mantienes tu puesto limpio y ordenado cuando hay mucho trabajo?', en:'How do you keep your workstation clean and organized when it gets busy?'},
      Q_PORQUE]},
-  {id:'recepcion', area:'Recepción', emoji:'🛎️', grupo:'operacion',
-   titulo:{es:'Recepción', en:'Reception'},
-   turno:{h:26, libres:3, min:{es:'Mínimo 1 mes', en:'1 month minimum'}},
-   desc:{es:'Sé la primera cara de Casa Kiwi: check-ins, atención a huéspedes de todo el mundo y apoyo en la promoción de fiestas y eventos. Incluye turnos de noche.', en:'Be the first face of Casa Kiwi: check-ins, helping guests from all over the world and promoting our parties and events. Includes night shifts.'},
-   tareas:{es:['Check-in y check-out','Atención a huéspedes en persona y por mensajes','Turnos nocturnos','Promoción de fiestas y eventos'], en:['Check-in and check-out','Guest service in person and by message','Night shifts','Promoting parties and events']},
+  {id:'recepcion', area:'Recepción', emoji:'🛎️', h:26, libres:3, min:{es:'30 días',en:'30 days'},
+   titulo:{es:'Recepción',en:'Reception'}, skills:{es:['Turno nocturno','Promotor de fiestas','Administración','Recepción'],en:['Night shift','Party promoter','Administration','Reception']},
+   desc:{es:'Buscamos una persona amable y responsable, con buena atención al cliente, para ayudar en recepción, check-ins, check-outs y reservas. Tener experiencia o conocer sistemas como Lobby es un plus, pero te guiamos en todo. Valoramos el orden, hacer varias cosas a la vez y la buena actitud. En Casa Kiwi no solo serás voluntario: serás parte de nuestra familia. 🥝',
+         en:"We're looking for a friendly, responsible person with great customer service skills to help with reception, check-ins, check-outs and reservations. Previous experience or knowledge of systems like Lobby is a plus, but we'll guide you through everything. We value organization, multitasking and a positive attitude. At Casa Kiwi, you won't just volunteer — you'll become part of our family. 🥝"},
    preguntas:[
      {es:'¿Cuál es tu nivel de español? Muchos de nuestros huéspedes son latinoamericanos.', en:"What's your Spanish level? Many of our guests are Latin American."},
-     {es:'¿Tienes experiencia en recepción, hostales, hoteles o atención al cliente?', en:'Do you have experience in reception, hostels, hotels or customer service?'},
+     {es:'¿Tienes experiencia en recepción, hostales, hoteles o atención al cliente?', en:'Do you have previous experience in reception, hostels, hotels or customer service?'},
      {es:'¿Has usado algún sistema de gestión hotelera? ¿Conoces Lobby PMS?', en:'Have you used any hotel management system before? Are you familiar with Lobby PMS?'},
      {es:'¿Te sientes cómodo haciendo turnos de noche y promocionando fiestas y eventos?', en:'Are you comfortable working night shifts and helping promote our parties and events?'},
-     {es:'¿Qué significa para ti un excelente servicio al cliente? ¿Cómo manejas varias tareas a la vez?', en:'What does excellent customer service mean to you? How do you handle several tasks at once?'},
+     {es:'¿Qué significa para ti un excelente servicio al cliente?', en:'What does excellent customer service mean to you?'},
      Q_PORQUE]},
-  {id:'aseo', area:'Aseo', emoji:'🧹', grupo:'operacion',
-   titulo:{es:'Limpieza', en:'Housekeeping'},
-   turno:{h:26, libres:3, min:{es:'Mínimo 1 mes', en:'1 month minimum'}},
-   desc:{es:'Ayúdanos a mantener Casa Kiwi bonita: habitaciones, baños y zonas comunes, siguiendo una lista de tareas en equipo.', en:'Help us keep Casa Kiwi beautiful: rooms, bathrooms and common areas, following a team checklist.'},
-   tareas:{es:['Limpieza de habitaciones y baños','Tender camas y lavandería','Zonas comunes y algo de jardinería'], en:['Cleaning rooms and bathrooms','Making beds and laundry','Common areas and some gardening']},
+  {id:'aseo', area:'Aseo', emoji:'🧹', h:26, libres:3, min:{es:'30 días',en:'30 days'},
+   titulo:{es:'Limpieza',en:'Housekeeping'}, skills:{es:['Limpieza','Tareas domésticas','Jardinería'],en:['Cleaning','Housekeeping','Gardening']},
+   desc:{es:'🌴 ¡Únete a la familia Casa Kiwi en Medellín! Buscamos viajeros responsables, organizados y positivos que nos ayuden a mantener el hostal limpio, cómodo y acogedor. 🧹✨ Apoyarás al equipo de limpieza tendiendo camas, limpiando habitaciones y ordenando las zonas comunes. ¡Disfruta nuestra comunidad internacional y la magia de Medellín! 💚',
+         en:"🌴 Join the Casa Kiwi family in Medellín! We're looking for responsible, organized and positive travelers to help us keep our hostel clean, comfortable and welcoming. 🧹✨ You'll support our housekeeping team by cleaning rooms, making beds and organizing shared spaces. Enjoy our international community and discover the magic of Medellín! 💚"},
    preguntas:[
      {es:'¿Tienes experiencia en limpieza o housekeeping? Cuéntanos.', en:'Do you have any previous housekeeping or cleaning experience? Tell us about it.'},
      {es:'¿Cómo te aseguras de que tus tareas de limpieza queden bien hechas y con detalle?', en:'How do you make sure your cleaning tasks are completed properly and with attention to detail?'},
      {es:'¿Te sientes cómodo trabajando en equipo, con una lista de tareas y un horario asignado (a veces fines de semana)?', en:'Are you comfortable working in a team, with a checklist and an assigned schedule (sometimes weekends)?'},
      Q_PORQUE]},
-  {id:'mantenimiento', area:'Mantenimiento', emoji:'🔧', grupo:'operacion',
-   titulo:{es:'Mantenimiento', en:'Maintenance'},
-   turno:{h:26, libres:3, min:{es:'Mínimo 1 mes', en:'1 month minimum'}},
-   desc:{es:'Ayúdanos a cuidar la casa: pintura, pequeñas reparaciones, carpintería y jardín.', en:'Help us take care of the house: painting, small repairs, carpentry and gardening.'},
-   tareas:{es:['Pintura y decoración','Reparaciones básicas (electricidad, plomería, carpintería)','Jardinería'], en:['Painting and decoration','Basic repairs (electrical, plumbing, carpentry)','Gardening']},
+  {id:'mantenimiento', area:'Mantenimiento', emoji:'🔧', h:26, libres:3, min:{es:'30 días',en:'30 days'},
+   titulo:{es:'Mantenimiento',en:'Maintenance'}, skills:{es:['Pintura y decoración','Construcción y reparación','Jardinería'],en:['Painting & decoration','Construction & repair','Gardening']},
+   desc:{es:'Buscamos una persona responsable y proactiva que nos ayude a cuidar Casa Kiwi: reparaciones básicas, pintura, revisiones generales y mantenimiento preventivo. ¡Tener experiencia en electricidad, plomería, carpintería o mantenimiento es un gran plus! Trabajarás con nuestro equipo y te guiaremos en todo el proceso. 🥝🔧',
+         en:"We're looking for a responsible, proactive person to help us take care of Casa Kiwi. You'll support basic repairs, painting, general inspections and preventive maintenance. Experience with electricity, plumbing, carpentry or general maintenance is a big plus! You'll work alongside our team, and we'll guide and support you throughout the whole process. 🥝🔧"},
    preguntas:[
      {es:'¿Tienes experiencia en mantenimiento, reparaciones o trabajo manual? Cuéntanos.', en:'Do you have any previous experience with maintenance, repairs or hands-on work? Tell us about it.'},
      {es:'¿Con qué herramientas y tareas te sientes cómodo (pintura, electricidad básica, plomería, carpintería…)?', en:'Which tools and tasks are you comfortable with (painting, basic electricity, plumbing, carpentry…)?'},
      {es:'Cuando encuentras un problema que no sabes arreglar, ¿qué haces normalmente?', en:"When you find a problem you don't know how to fix, what do you usually do?"},
-     {es:'Si tienes fotos de trabajos anteriores, pon el enlace aquí.', en:'If you have photos of previous work, share the link here.'},
      Q_PORQUE]},
-  {id:'lider', area:'Recepción', emoji:'⭐', grupo:'gestion',
-   titulo:{es:'Líder de equipo de voluntarios', en:'Volunteer Team Leader'},
-   turno:{h:30, libres:3, min:{es:'Mínimo 2 meses', en:'2 months minimum'}}, destacado:{es:'Habitación privada', en:'Private room'},
-   desc:{es:'Eres el puente entre el equipo de Casa Kiwi y los voluntarios (bar, recepción, limpieza, mantenimiento y creativos): organizas turnos y tareas y mantienes la buena energía.', en:'You are the link between the Casa Kiwi team and our volunteers (bar, reception, cleaning, maintenance and creative): you organize shifts and tasks and keep the vibe great.'},
-   tareas:{es:['Coordinar turnos, tareas y seguimiento diario','Apoyo en recepción, bar y administración','Organizar y promocionar eventos'], en:['Coordinate shifts, tasks and daily follow-up','Support reception, bar and admin','Organize and promote events']},
-   nota:{es:'Cupo ocupado hasta el 20 de febrero de 2027. Puedes postularte para fechas posteriores.', en:'Filled until February 20, 2027. You can apply for later dates.'},
+  {id:'lider', area:'Recepción', emoji:'⭐', h:30, libres:3, min:{es:'2 meses',en:'2 months'}, privada:true,
+   titulo:{es:'Líder de equipo de voluntarios',en:'Volunteer Team Leader'}, skills:{es:['Promotor de fiestas','Administración','Recepción','Bartending'],en:['Party promoter','Administration','Reception','Bartending']},
+   desc:{es:'Lidera nuestro equipo de voluntarios en Casa Kiwi, un hostal en Provenza, Medellín. Serás nuestra mano derecha: coordinarás a los voluntarios del bar, la recepción y los eventos, ayudarás con tareas administrativas y te asegurarás de que los huéspedes tengan una estadía increíble. A cambio tienes tu propia HABITACIÓN PRIVADA, desayuno y 3 días libres por semana. Buscamos un líder natural que quiera vivir un tiempo en Colombia.',
+         en:"Lead our volunteer team at Casa Kiwi, a hostel in Provenza, Medellín. You'll be our right hand: coordinating volunteers in the bar, reception and events, helping with admin tasks and making sure guests have an amazing stay. In return you get your own PRIVATE ROOM, breakfast and 3 days off per week. We're looking for a natural leader who wants to live in Colombia for a while."},
+   nota:{es:'Cupo ocupado hasta el 20 de febrero de 2027. Puedes postularte para fechas posteriores.',en:'Filled until February 20, 2027. You can apply for later dates.'},
    preguntas:[
      {es:'¿Por qué serías un gran líder para un equipo de voluntarios de todo el mundo?', en:'Why do you think you would be a great leader for a team of volunteers from all over the world?'},
      {es:'¿Has liderado un equipo antes (trabajo, hostal, proyecto o voluntariado)? Cuéntanos dónde y cómo.', en:'Have you ever led a team (at work, in a hostel, in a project or as a volunteer)? Tell us where and how.'},
      {es:'¿Qué habilidades tienes y con qué nivel? (idiomas, administración, tecnología o programación, eventos…)', en:'Which skills do you have and at what level? (languages, admin, tech or programming, events…)'},
      {es:'¿Cuánto tiempo planeas quedarte en Colombia? Confirma tus fechas (mínimo 2 meses).', en:'How long are you planning to stay in Colombia? Please confirm your dates (minimum 2 months).'}]},
-  {id:'admin', area:'Recepción', emoji:'💼', grupo:'gestion',
-   titulo:{es:'Asistente de administración y gerencia', en:'Admin & Management Assistant'},
-   turno:{h:26, libres:3, min:{es:'Mínimo 1 mes', en:'1 month minimum'}}, destacado:{es:'Trae tu computador', en:'Bring your laptop'},
-   desc:{es:'Mano derecha de la gerencia: reservas, marketing, revenue, compras y operación diaria del hostal. Ideal para nómadas digitales o personas con experiencia en oficina, hotelería o marketing.', en:"The manager's right hand: reservations, marketing, revenue, purchasing and daily operations. Great for digital nomads or people with office, hospitality or marketing experience."},
-   tareas:{es:['Reservas, mensajes a huéspedes y canales OTA','Apoyo en redes, contenido y promociones','Tarifas, disponibilidad y reportes sencillos','Compras, inventario y tareas administrativas'], en:['Reservations, guest messages and OTA channels','Support with social media, content and promotions','Rates, availability and simple reports','Purchasing, inventory and admin tasks']},
+  {id:'admin', area:'Recepción', emoji:'💼', h:26, libres:3, min:{es:'30 días',en:'30 days'},
+   titulo:{es:'Asistente de administración y gerencia',en:'Admin & Management Assistant'}, skills:{es:['Administración'],en:['Administration']},
+   desc:{es:'¡Sé la mano derecha de la gerencia en un hostal en Provenza, Medellín! Ayudarás con reservas, marketing, revenue, compras y la operación diaria del hostal: un poco de todo. Debes viajar con tu propio computador.',
+         en:"Be our manager's right hand at a hostel in Provenza, Medellín! You'll help with reservations, marketing, revenue management, purchasing and day-to-day hotel operations – a bit of everything. You must travel with your own laptop."},
    preguntas:[
      {es:'¿Viajas con tu propio computador?', en:'Do you travel with your own laptop?'},
      {es:'¿Qué experiencia tienes en administración, reservas, marketing u hotelería?', en:'What experience do you have in administration, reservations, marketing or hospitality?'},
      {es:'¿Qué herramientas manejas? (Excel/Google Sheets, PMS o sistemas de reservas, Canva, redes sociales)', en:'Which tools do you use? (Excel/Google Sheets, PMS or booking systems, Canva, social media)'},
      Q_PORQUE]},
-  {id:'redes', area:'Arte', emoji:'📱', grupo:'creativo',
-   titulo:{es:'Redes sociales y creador de contenido', en:'Social Media & Content Creator'},
-   turno:{h:26, libres:3, min:{es:'Mínimo 1 mes', en:'1 month minimum'}},
-   desc:{es:'Haz crecer el Instagram y TikTok de Casa Kiwi: calendario de contenido, Reels, TikToks, historias y captions.', en:"Grow Casa Kiwi's Instagram and TikTok: content calendar, Reels, TikToks, stories and captions."},
-   tareas:{es:['Planear y publicar contenido','Grabar y editar videos cortos','Cubrir eventos y la vida del hostal'], en:['Plan and post content','Film and edit short videos','Cover events and hostel life']},
+  {id:'redes', area:'Arte', emoji:'📱', h:26, libres:3, min:{es:'30 días',en:'30 days'},
+   titulo:{es:'Redes sociales y creador de contenido',en:'Social Media & Content Creator'}, skills:{es:['Redes sociales','Producción de videos'],en:['Social media','Video production']},
+   desc:{es:'📱 ¿Te encanta crear contenido? Únete a Casa Kiwi en Provenza, Medellín, y ayúdanos a crecer en Instagram y TikTok. Vas a planear, grabar y editar Reels, historias y publicaciones sobre el hostal, nuestros eventos, los huéspedes y la ciudad, y a construir tu portafolio. Pedimos mínimo 1 mes para que de verdad crezcan las cuentas. 🌴',
+         en:"📱 Love creating content? Join Casa Kiwi in Provenza, Medellín and help us grow our Instagram and TikTok! You'll plan, film and edit Reels, Stories and posts about the hostel, our events, our guests and the city, and build your portfolio while enjoying our international community. We ask for 1 month minimum so you can really grow our accounts. 🌴"},
    preguntas:[
      {es:'Cuéntanos tu experiencia creando contenido: ¿qué cuentas o marcas has manejado y qué tipo de contenido te gusta hacer?', en:'Tell us about your experience creating content for social media: which accounts or brands have you managed, and what content do you enjoy making?'},
      {es:'¿Con qué apps grabas y editas (CapCut, InShot, Premiere, Canva…)? ¿Traes tu propio celular o computador?', en:'Which apps do you use to film and edit (CapCut, InShot, Premiere, Canva…)? Will you bring your own phone/laptop?'},
      {es:'Pon enlaces a tu trabajo: Instagram, TikTok o cuentas donde hayas creado contenido.', en:"Share links to your work: Instagram, TikTok or any account you've created content for."}]},
-  {id:'foto', area:'Arte', emoji:'📸', grupo:'creativo',
-   titulo:{es:'Fotógrafo', en:'Photographer'},
-   turno:{h:20, libres:2, min:{es:'Mínimo 1 semana', en:'1 week minimum'}}, destacado:{es:'Intercambio liviano', en:'Light exchange'},
-   desc:{es:'Algunas sesiones de fotos por semana: habitaciones, eventos, huéspedes y las calles de Provenza, para la web, las plataformas de reservas y redes.', en:'A few photo sessions a week: rooms, events, guests and the streets of Provenza, for our website, booking platforms and social media.'},
-   tareas:{es:['Fotos de espacios y habitaciones','Cubrir eventos (a veces de noche)','Editar y entregar las fotos'], en:['Photos of spaces and rooms','Cover events (sometimes at night)','Edit and deliver photos']},
+  {id:'foto', area:'Arte', emoji:'📸', h:20, libres:2, min:{es:'1 semana',en:'1 week'},
+   titulo:{es:'Fotógrafo',en:'Photographer'}, skills:{es:['Fotografía'],en:['Photography']},
+   desc:{es:'📸 ¿Te encanta la fotografía? Únete a Casa Kiwi en Provenza, Medellín, y captura el hostal, nuestros eventos, los huéspedes y la ciudad. Tomarás y editarás fotos para nuestra web, las plataformas de reservas y las redes, mientras construyes tu portafolio. ¡Trae tu cámara (o un buen celular) y tu ojo creativo! 🌴',
+         en:"📸 Love photography? Join Casa Kiwi in Provenza, Medellín and capture the hostel, our events, our guests and the city! You'll shoot and edit photos for our website, booking platforms and social media, and build your portfolio while enjoying our international community. Bring your camera (or a great phone) and your creative eye! 🌴"},
    preguntas:[
      {es:'Cuéntanos tu experiencia en fotografía: ¿qué te gusta fotografiar (espacios, personas, eventos, viajes, comida…)?', en:'Tell us about your photography experience: what do you like to shoot (spaces, people, events, travel, food…)?'},
      {es:'¿Qué equipo traes (cámara, lentes, celular…) y con qué apps editas?', en:'Which equipment will you bring (camera, lenses, phone…) and which editing apps do you use?'},
      {es:'¿Te sientes cómodo fotografiando huéspedes y eventos (a veces de noche) y trabajando con un equipo creativo multicultural?', en:'Are you comfortable photographing guests and events (sometimes in the evening) and working with a multicultural creative team?'},
      {es:'Pon enlaces a tu trabajo: Instagram, web, Behance o portafolio.', en:'Share links to your work: Instagram, website, Behance or portfolio.'}]},
-  {id:'mural', area:'Arte', emoji:'🎨', grupo:'creativo',
-   titulo:{es:'Muralista', en:'Mural artist'},
-   turno:{h:20, libres:2, min:{es:'Mínimo 1 semana', en:'1 week minimum'}}, destacado:{es:'Intercambio liviano', en:'Light exchange'},
-   desc:{es:'Pinta nuestras paredes: más o menos un mural o proyecto de decoración por semana, a tu ritmo.', en:'Paint our walls: roughly one mural or decoration project per week, at your own pace.'},
-   tareas:{es:['Murales en zonas comunes','Señalización y decoración','Proyectos artísticos con el equipo'], en:['Murals in common areas','Signage and decoration','Art projects with the team']},
+  {id:'mural', area:'Arte', emoji:'🎨', h:20, libres:2, min:{es:'1 semana',en:'1 week'},
+   titulo:{es:'Muralista',en:'Mural artist'}, skills:{es:['Artes','Pintura y decoración'],en:['Arts','Painting & decoration']},
+   desc:{es:'🎨 ¿Eres artista? Únete a Casa Kiwi en Provenza, Medellín, y deja tu huella en nuestras paredes. Pintarás murales, decorarás habitaciones y zonas comunes y crearás piezas que le dan personalidad al hostal, mientras disfrutas nuestra comunidad internacional y la ciudad. ¡Trae tus ideas y tus pinceles! 🌴',
+         en:"🎨 Are you an artist? Join Casa Kiwi in Provenza, Medellín and leave your mark on our walls! You'll paint murals, decorate rooms and common areas, and create crafts and decor that give our hostel its personality, while enjoying our international community and the city. Bring your ideas and your brushes! 🌴"},
    preguntas:[
      {es:'Cuéntanos tu trayectoria artística: ¿qué estilos trabajas (murales, street art, ilustración…)?', en:'Tell us about your art background: which styles do you work in (murals, street art, illustration…)?'},
      {es:'¿Has pintado murales o piezas grandes antes? Cuéntanos.', en:'Have you painted murals or large-scale pieces before? Tell us about them.'},
      {es:'¿Ya tienes una idea de mural para un hostal como Casa Kiwi? ¡Compártela!', en:'Do you already have an idea for a mural at a hostel like Casa Kiwi? Share it with us!'},
-     {es:'¿Tienes experiencia en manualidades, señalización o decoración de interiores?', en:'Do you have experience with crafts, signage or interior decoration?'},
      {es:'Pon enlaces a tu trabajo: Instagram, Behance, web o portafolio.', en:'Share links to your work: Instagram, Behance, website or portfolio.'}]}
 ];
 
-const GRUPOS = [
-  {id:'todas', es:'Todas', en:'All'},
-  {id:'operacion', es:'Operación', en:'Operations'},
-  {id:'gestion', es:'Gestión', en:'Management'},
-  {id:'creativo', es:'Creativas', en:'Creative'}
-];
-
-let lang = 'es', filtro = 'todas';
+let lang = 'es';
+let actual = VACANTES[0].id;
 const $ = id => document.getElementById(id);
 const t = o => o[lang];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const vac = () => VACANTES.find(v => v.id === actual);
+const horas = v => lang==='es' ? `${v.h} horas por semana · ${v.libres} días libres` : `${v.h} hours per week · ${v.libres} days off`;
 
-function pintarFiltros(){
-  $('filtros').innerHTML = GRUPOS.map(g => `<button data-g="${g.id}" class="${g.id===filtro?'on':''}">${g[lang]}</button>`).join('');
+function pintarGaleria(){
+  $('galeria').innerHTML = FOTOS.slice(0,5).map((id,i)=>`<img src="${foto(id, i?600:1200)}" alt="Casa Kiwi Hostel" loading="${i?'lazy':'eager'}" data-foto>`).join('') +
+    `<button class="verfotos" id="verFotos">${lang==='es'?'Ver todas las fotos':'Show all photos'}</button>`;
 }
 function pintarVacantes(){
-  const L = lang==='es';
-  $('grid').innerHTML = VACANTES.filter(v => filtro==='todas' || v.grupo===filtro).map(v => `
-    <article class="card">
-      <div class="emoji">${v.emoji}</div>
-      <h3>${esc(t(v.titulo))}</h3>
-      <div class="chips">
-        <span>${v.turno.h} ${L?'h/semana':'h/week'}</span>
-        <span>${v.turno.libres} ${L?'días libres':'days off'}</span>
-        <span>${esc(t(v.turno.min))}</span>
-        ${v.destacado?`<span class="dest">${esc(t(v.destacado))}</span>`:''}
-      </div>
-      <p>${esc(t(v.desc))}</p>
-      <ul>${t(v.tareas).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
-      ${v.nota?`<div class="nota">${esc(t(v.nota))}</div>`:''}
-      <button data-v="${v.id}">${L?'Postularme':'Apply'} →</button>
-    </article>`).join('');
+  $('vacantes').innerHTML = VACANTES.map(v => `
+    <button class="vac ${v.id===actual?'on':''}" data-v="${v.id}">
+      <span class="ico">${v.emoji}</span>
+      <span><b>${esc(t(v.titulo))}</b><small>${horas(v)} · ${lang==='es'?'mín.':'min.'} ${t(v.min)}</small></span>
+    </button>`).join('');
+  const v = vac();
+  $('detalle').innerHTML = `
+    <h3>${v.emoji} ${esc(t(v.titulo))}</h3>
+    <div class="skills">${t(v.skills).map(s=>`<span>${esc(s)}</span>`).join('')}</div>
+    <p>${esc(t(v.desc))}</p>
+    ${v.nota?`<div class="nota">${esc(t(v.nota))}</div>`:''}`;
+  $('latTitulo').textContent = `${v.emoji} ${t(v.titulo)}`;
+  $('latDatos').innerHTML = [
+    `⏱️ ${horas(v)}`,
+    `📅 ${lang==='es'?'Estadía mínima':'Minimum stay'}: ${t(v.min)}`,
+    `🛏️ ${v.privada ? (lang==='es'?'Habitación privada':'Private room') : (lang==='es'?'Habitación compartida':'Shared room')}`,
+    `🍳 ${lang==='es'?'Desayuno incluido':'Breakfast included'}`
+  ].map(x=>`<li>${esc(x)}</li>`).join('');
+}
+function pintarOferta(){
+  const v = vac();
+  $('oferta').innerHTML = OFERTA.map((o,i) => {
+    const d = (i===0 && v.privada) ? {es:'Habitación privada',en:'Private room'} : o.d;
+    return `<div><span class="i">${o.i}</span><span><b>${esc(t(o.t))}</b><span>${esc(t(d))}</span></span></div>`;
+  }).join('');
 }
 function pintarSelect(){
-  const actual = $('vacante').value;
-  $('vacante').innerHTML = `<option value="">${lang==='es'?'Elige una vacante…':'Choose a position…'}</option>` +
-    VACANTES.map(v => `<option value="${v.id}">${v.emoji} ${esc(t(v.titulo))}</option>`).join('');
+  $('vacante').innerHTML = VACANTES.map(v => `<option value="${v.id}">${v.emoji} ${esc(t(v.titulo))}</option>`).join('');
   $('vacante').value = actual;
 }
 function pintarPreguntas(){
-  const v = VACANTES.find(x => x.id === $('vacante').value);
-  const guardadas = [...document.querySelectorAll('#preguntas textarea')].map(x => x.value);
-  if(!v){ $('bloqueTitulo').textContent = lang==='es'?'Elige una vacante para ver sus preguntas':'Choose a position to see its questions'; $('preguntas').innerHTML=''; return; }
-  $('bloqueTitulo').textContent = `${v.emoji} ${t(v.titulo)}`;
-  $('preguntas').innerHTML = v.preguntas.map((q,i) =>
-    `<div><label>${esc(t(q))} <i>*</i></label><textarea data-i="${i}" maxlength="2000" required></textarea></div>`).join('');
-  if($('preguntas').dataset.v === v.id) document.querySelectorAll('#preguntas textarea').forEach((x,i)=>{ x.value = guardadas[i]||''; });
+  const v = vac();
+  const previas = $('preguntas').dataset.v === v.id ? [...document.querySelectorAll('#preguntas textarea')].map(x=>x.value) : [];
+  $('formTitulo').textContent = `${lang==='es'?'Postularme':'Apply'} · ${v.emoji} ${t(v.titulo)}`;
+  $('preguntas').innerHTML = v.preguntas.map((q,i)=>`<div><label>${esc(t(q))} <i>*</i></label><textarea data-i="${i}" maxlength="2000"></textarea></div>`).join('');
+  document.querySelectorAll('#preguntas textarea').forEach((x,i)=>{ x.value = previas[i]||''; });
   $('preguntas').dataset.v = v.id;
 }
+function pintarTodo(){ pintarGaleria(); pintarVacantes(); pintarOferta(); pintarSelect(); pintarPreguntas(); }
 function setLang(l){
   lang = l; document.body.className = l; document.documentElement.lang = l;
   document.querySelectorAll('.idioma button').forEach(b => b.classList.toggle('on', b.dataset.set===l));
-  pintarFiltros(); pintarVacantes(); pintarSelect(); pintarPreguntas();
+  pintarTodo();
 }
+function elegir(id){ actual = id; pintarVacantes(); pintarOferta(); pintarSelect(); pintarPreguntas(); }
 
 document.querySelector('.idioma').addEventListener('click', e => { if(e.target.dataset.set) setLang(e.target.dataset.set); });
-$('filtros').addEventListener('click', e => { if(e.target.dataset.g){ filtro = e.target.dataset.g; pintarFiltros(); pintarVacantes(); } });
-$('grid').addEventListener('click', e => {
-  const id = e.target.dataset.v; if(!id) return;
-  $('vacante').value = id; pintarPreguntas();
-  $('formulario').scrollIntoView({behavior:'smooth'});
+$('vacantes').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if(b) elegir(b.dataset.v); });
+$('vacante').addEventListener('change', e => elegir(e.target.value));
+$('abrirForm').addEventListener('click', () => $('modalForm').classList.add('abierto'));
+document.addEventListener('click', e => {
+  if(e.target.matches('[data-cerrar]') || e.target.classList.contains('modal')) e.target.closest('.modal').classList.remove('abierto');
+  if(e.target.id==='verFotos' || e.target.matches('[data-foto]')){
+    $('fotosgrid').innerHTML = FOTOS.map(id=>`<img src="${foto(id,1200)}" alt="Casa Kiwi Hostel" loading="lazy">`).join('');
+    $('modalFotos').classList.add('abierto');
+  }
 });
-$('vacante').addEventListener('change', pintarPreguntas);
+document.addEventListener('keydown', e => { if(e.key==='Escape') document.querySelectorAll('.modal.abierto').forEach(m=>m.classList.remove('abierto')); });
 
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {auth:{persistSession:false}});
 
@@ -379,53 +402,42 @@ $('form').addEventListener('submit', async e => {
   e.preventDefault();
   const err = $('error'); err.innerHTML = '';
   const L = lang==='es';
-  if($('website').value) return; // trampa para bots
-  const campos = ['vacante','nombre','apellido','pais','correo','telefono','llegada','salida','idiomas'];
-  const vacio = campos.find(id => !$(id).value.trim()) || [...document.querySelectorAll('#preguntas textarea')].find(x=>!x.value.trim());
-  if(vacio){ err.innerHTML = `<div class="msg err">${L?'Falta llenar un campo obligatorio.':'A required field is missing.'}</div>`; (vacio.focus?vacio:$(vacio)).focus(); return; }
-  if(!/^\S+@\S+\.\S+$/.test($('correo').value.trim())){ err.innerHTML = `<div class="msg err">${L?'Revisa tu correo.':'Please check your email.'}</div>`; $('correo').focus(); return; }
-  if(!/^\+\d[\d\s().-]{6,}$/.test($('telefono').value.trim())){ err.innerHTML = `<div class="msg err">${L?'Escribe tu WhatsApp con el código del país, empezando por +.':'Write your WhatsApp with the country code, starting with +.'}</div>`; $('telefono').focus(); return; }
-  if($('salida').value <= $('llegada').value){ err.innerHTML = `<div class="msg err">${L?'La fecha de salida debe ser después de la llegada.':'Departure must be after arrival.'}</div>`; $('salida').focus(); return; }
-  if(!$('acepto').checked){ err.innerHTML = `<div class="msg err">${L?'Debes aceptar el uso de tus datos.':'Please accept the data notice.'}</div>`; return; }
+  const fallo = (m, el) => { err.innerHTML = `<div class="msg">${m}</div>`; if(el) el.focus(); };
+  if($('website').value) return;
+  const obligatorios = ['nombre','apellido','pais','correo','telefono','llegada','salida','idiomas'].map($);
+  const vacio = obligatorios.find(x => !x.value.trim()) || [...document.querySelectorAll('#preguntas textarea')].find(x=>!x.value.trim());
+  if(vacio) return fallo(L?'Falta llenar un campo obligatorio.':'A required field is missing.', vacio);
+  if(!/^\S+@\S+\.\S+$/.test($('correo').value.trim())) return fallo(L?'Revisa tu correo.':'Please check your email.', $('correo'));
+  if(!/^\+\d[\d\s().-]{6,}$/.test($('telefono').value.trim())) return fallo(L?'Escribe tu WhatsApp con el código del país, empezando por +.':'Write your WhatsApp with the country code, starting with +.', $('telefono'));
+  if($('salida').value <= $('llegada').value) return fallo(L?'La fecha de salida debe ser después de la llegada.':'Departure must be after arrival.', $('salida'));
+  if(!$('acepto').checked) return fallo(L?'Debes aceptar el uso de tus datos.':'Please accept the data notice.');
 
-  const v = VACANTES.find(x => x.id === $('vacante').value);
+  const v = vac();
   const respuestas = v.preguntas.map((q,i) => `• ${q.es}\n${document.querySelector(`#preguntas textarea[data-i="${i}"]`).value.trim()}`).join('\n\n');
   const texto = `Postulación web · ${v.titulo.es}\nIdiomas: ${$('idiomas').value.trim()}\nIdioma del formulario: ${lang.toUpperCase()}\n\n${respuestas}`;
   const fila = {
-    nombre: $('nombre').value.trim(),
-    apellido: $('apellido').value.trim(),
-    genero: $('genero').value || null,
-    pais: $('pais').value.trim(),
-    plataforma: 'Web Casa Kiwi',
-    enlace_perfil: $('enlace').value.trim() || null,
-    telefono: $('telefono').value.trim(),
-    correo: $('correo').value.trim().toLowerCase(),
-    perfil: v.area,
-    fecha_llegada_tentativa: $('llegada').value,
-    fecha_salida_tentativa: $('salida').value,
-    etapa: 'contacto',
-    proxima_accion: `Revisar postulación web: ${v.titulo.es}`,
+    nombre: $('nombre').value.trim(), apellido: $('apellido').value.trim(),
+    genero: $('genero').value || null, pais: $('pais').value.trim(),
+    plataforma: 'Web Casa Kiwi', enlace_perfil: $('enlace').value.trim() || null,
+    telefono: $('telefono').value.trim(), correo: $('correo').value.trim().toLowerCase(),
+    perfil: v.area, fecha_llegada_tentativa: $('llegada').value, fecha_salida_tentativa: $('salida').value,
+    etapa: 'contacto', proxima_accion: `Revisar postulación web: ${v.titulo.es}`,
     fecha_seguimiento: new Date().toISOString().slice(0,10),
     seguimiento: [{tipo:'nota', etapa:'contacto', fecha:new Date().toISOString(), texto}]
   };
   const btn = $('btnEnviar'); btn.disabled = true;
   const { error } = await sb.from('candidatos').insert(fila);
   btn.disabled = false;
-  if(error){
-    console.error(error);
-    err.innerHTML = `<div class="msg err">${L?'No pudimos enviar tu postulación. Intenta de nuevo o escríbenos por WhatsApp al +57 310 551 1437.':'We could not send your application. Please try again or message us on WhatsApp at +57 310 551 1437.'}</div>`;
-    return;
-  }
+  if(error){ console.error(error); return fallo(L?'No pudimos enviar tu postulación. Intenta de nuevo o escríbenos por WhatsApp al +57 310 551 1437.':'We could not send your application. Please try again or message us on WhatsApp at +57 310 551 1437.'); }
   const msg = encodeURIComponent(L ? `Hola! Soy ${fila.nombre}, me postulé por la web para la vacante de ${v.titulo.es}.` : `Hi! I'm ${fila.nombre}, I applied on the website for the ${v.titulo.en} position.`);
   $('waLink').href = `https://wa.me/573105511437?text=${msg}`;
-  $('form').style.display = 'none'; $('ok').style.display = 'block';
-  $('ok').scrollIntoView({behavior:'smooth', block:'center'});
+  $('formWrap').style.display = 'none'; $('ok').style.display = 'block';
 });
 
 // Abrir una vacante directa con ?vacante=bar
 const pre = new URLSearchParams(location.search).get('vacante');
+if(pre && VACANTES.some(v=>v.id===pre)) actual = pre;
 setLang((navigator.language||'es').startsWith('es') ? 'es' : 'en');
-if(pre && VACANTES.some(v=>v.id===pre)){ $('vacante').value = pre; pintarPreguntas(); }
 </script>
 </body>
 </html>
