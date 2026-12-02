@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{--acento:#F15A3A;--kiwi:#C9DB32;--texto:#2d2d2d;--suave:#6f6f6f;--linea:#e6e6e6;--fondo:#f7f7f5;--verde:#31572C}
+  :root{--acento:#1f1f1f;--marca:#F15A3A;--texto:#262626;--suave:#707070;--linea:#e5e5e5;--fondo:#f6f6f4}
   *{box-sizing:border-box}
   body{margin:0;font-family:'Nunito Sans',system-ui,sans-serif;color:var(--texto);background:#fff;font-size:16px;line-height:1.55}
   a{color:var(--acento)}
@@ -20,84 +20,83 @@
   header.top{border-bottom:1px solid var(--linea);background:#fff;position:sticky;top:0;z-index:30}
   header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
   .logo{font-weight:800;letter-spacing:.03em;font-size:18px}
-  .logo b{color:var(--acento)}
+  .logo b{color:var(--marca);font-weight:800}
+  .logo{font-weight:700;letter-spacing:.12em;font-size:15px}
   .idioma{display:flex;gap:4px}
   .idioma button{border:1px solid var(--linea);background:#fff;border-radius:6px;padding:5px 10px;font:700 13px 'Nunito Sans';cursor:pointer;color:var(--suave)}
   .idioma button.on{border-color:var(--texto);color:var(--texto)}
 
   /* galería */
-  .galeria{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:8px;margin:20px 0 0;border-radius:14px;overflow:hidden;position:relative}
+  .galeria{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:6px;margin:20px 0 0;border-radius:8px;overflow:hidden;position:relative}
   .galeria img{width:100%;height:100%;object-fit:cover;display:block;cursor:pointer;transition:filter .15s}
   .galeria img:hover{filter:brightness(.9)}
   .galeria img:first-child{grid-row:1/3}
   .verfotos{position:absolute;right:14px;bottom:14px;background:#fff;border:1px solid var(--texto);border-radius:8px;padding:7px 14px;font:700 14px 'Nunito Sans';cursor:pointer}
 
   .cabecera{padding:22px 0 18px;border-bottom:1px solid var(--linea)}
-  .cabecera h1{font-size:30px;font-weight:800}
+  .cabecera h1{font-size:28px;font-weight:700}
   .cabecera .lugar{color:var(--suave);margin-top:4px}
   .cabecera .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-  .tag{font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;background:var(--fondo);border:1px solid var(--linea)}
+  .tag{font-size:13px;font-weight:600;color:var(--suave);border-radius:4px;padding:3px 10px;border:1px solid var(--linea)}
 
   .cuerpo{display:grid;grid-template-columns:1fr 360px;gap:40px;padding:28px 0 60px;align-items:start}
   section.bloque{padding:26px 0;border-bottom:1px solid var(--linea)}
   section.bloque:first-child{padding-top:0}
-  section.bloque h2{font-size:21px;font-weight:800;margin-bottom:16px}
+  section.bloque h2{font-size:19px;font-weight:700;margin-bottom:16px}
 
   /* vacantes */
-  .vacantes{display:grid;gap:10px}
-  .vac{display:flex;gap:14px;align-items:center;border:1.5px solid var(--linea);border-radius:12px;padding:14px 16px;cursor:pointer;background:#fff;text-align:left;font:inherit;color:inherit;width:100%}
-  .vac:hover{border-color:#bdbdbd}
-  .vac.on{border-color:var(--acento);box-shadow:0 0 0 1px var(--acento)}
-  .vac .ico{font-size:26px;width:44px;height:44px;border-radius:10px;background:var(--fondo);display:grid;place-items:center;flex:none}
-  .vac b{display:block;font-size:16px}
+  .vacantes{display:grid;gap:0;border-top:1px solid var(--linea)}
+  .vac{display:flex;justify-content:space-between;gap:14px;align-items:center;border:0;border-bottom:1px solid var(--linea);border-left:3px solid transparent;padding:14px 14px;cursor:pointer;background:#fff;text-align:left;font:inherit;color:inherit;width:100%}
+  .vac:hover{background:var(--fondo)}
+  .vac.on{border-left-color:var(--acento);background:var(--fondo)}
+  .vac b{display:block;font-size:15px;font-weight:700}
   .vac small{color:var(--suave);font-size:13px}
-  .detalle{margin-top:18px;background:var(--fondo);border-radius:12px;padding:18px}
-  .detalle h3{font-size:18px;margin-bottom:6px}
+  .vac .flecha{color:var(--suave);font-size:18px}
+  .detalle{margin-top:20px}
+  .detalle h3{font-size:17px;font-weight:700;margin-bottom:6px}
   .detalle .skills{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
-  .detalle .skills span{background:#fff;border:1px solid var(--linea);border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700}
-  .detalle p{margin:0}
-  .detalle .nota{margin-top:12px;font-size:14px;background:#fff4d6;border-radius:8px;padding:8px 10px}
+  .detalle .skills span{border:1px solid var(--linea);border-radius:4px;padding:2px 8px;font-size:13px;color:var(--suave)}
+  .detalle p{margin:0;color:#3a3a3a}
+  .detalle .nota{margin-top:12px;font-size:14px;border-left:3px solid #c9a227;background:#fbf7ea;padding:8px 12px}
 
   /* oferta */
-  .oferta{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 26px}
-  .oferta div{display:flex;gap:12px}
-  .oferta .i{font-size:22px;width:28px;flex:none}
-  .oferta b{display:block;font-size:15px}
+  .oferta{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 30px}
+  .oferta b{display:block;font-size:15px;font-weight:700}
   .oferta span{color:var(--suave);font-size:14px}
-  .req{display:grid;gap:10px}
-  .req div{display:flex;gap:12px;font-size:15px}
-  .req .i{width:28px;font-size:20px}
+  .req{display:grid;gap:8px;margin:0;padding-left:18px;font-size:15px}
 
   /* tarjeta lateral */
-  .lateral{position:sticky;top:80px;border:1px solid var(--linea);border-radius:14px;padding:22px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
-  .lateral .t{font-size:13px;color:var(--suave);font-weight:700;text-transform:uppercase;letter-spacing:.05em}
-  .lateral h3{font-size:19px;margin:4px 0 12px}
-  .lateral ul{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px;font-size:15px}
-  .btn{display:block;width:100%;text-align:center;background:var(--acento);color:#fff;border:0;border-radius:10px;padding:14px;font:800 16px 'Nunito Sans';cursor:pointer}
-  .btn:hover{background:#d9472a}
+  .lateral{position:sticky;top:80px;border:1px solid var(--linea);border-radius:8px;padding:22px}
+  .lateral .t{font-size:12px;color:var(--suave);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+  .lateral h3{font-size:18px;font-weight:700;margin:4px 0 12px}
+  .lateral ul{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:0;font-size:14px}
+  .lateral li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--linea)}
+  .lateral li span{color:var(--suave)}
+  .btn{display:block;width:100%;text-align:center;background:var(--acento);color:#fff;border:0;border-radius:6px;padding:13px;font:700 15px 'Nunito Sans';cursor:pointer}
+  .btn:hover{background:#000}
   .lateral .wa{display:block;text-align:center;margin-top:12px;font-size:14px;color:var(--suave)}
 
   /* modal formulario y fotos */
   .modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:50;overflow:auto;padding:30px 14px}
   .modal.abierto{display:block}
-  .caja{background:#fff;max-width:680px;margin:0 auto;border-radius:16px;padding:26px;position:relative}
+  .caja{background:#fff;max-width:680px;margin:0 auto;border-radius:8px;padding:26px;position:relative}
   .cerrar{position:absolute;right:14px;top:12px;border:0;background:none;font-size:28px;cursor:pointer;color:var(--suave)}
-  .caja h2{font-size:22px;margin-bottom:4px}
+  .caja h2{font-size:20px;font-weight:700;margin-bottom:4px}
   .caja .sub{color:var(--suave);margin-bottom:18px}
   form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   .full{grid-column:1/-1}
   label{display:block;font-size:14px;font-weight:700;margin-bottom:5px}
-  label i{color:var(--acento);font-style:normal}
-  input,select,textarea{width:100%;font:15px 'Nunito Sans';padding:11px 12px;border:1.5px solid var(--linea);border-radius:9px;background:#fff;color:var(--texto)}
+  label i{color:var(--marca);font-style:normal}
+  input,select,textarea{width:100%;font:15px 'Nunito Sans';padding:10px 12px;border:1px solid #d6d6d6;border-radius:6px;background:#fff;color:var(--texto)}
   input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acento)}
   textarea{min-height:84px;resize:vertical}
-  .sep{grid-column:1/-1;border-top:1px solid var(--linea);padding-top:14px;font-weight:800}
+  .sep{grid-column:1/-1;border-top:1px solid var(--linea);padding-top:14px;font-weight:700}
   #preguntas{grid-column:1/-1;display:grid;gap:14px}
   .check{display:flex;gap:10px;font-size:14px}
   .check input{width:auto}
   .msg{background:#fde8e3;color:#8a2a17;border-radius:8px;padding:10px 12px;font-size:14px}
   .ok{display:none;text-align:center;padding:20px 0}
-  .ok h2{font-size:26px}
+  .ok h2{font-size:22px}
   .ok .btn{display:inline-block;width:auto;padding:13px 24px;margin-top:14px;text-decoration:none}
   .fotosgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;max-width:1000px;margin:0 auto}
   .fotosgrid img{width:100%;border-radius:8px;display:block}
@@ -130,7 +129,7 @@
   <div class="cabecera">
     <h1 data-lang="es">Voluntariado en Casa Kiwi Hostel</h1>
     <h1 data-lang="en">Volunteer at Casa Kiwi Hostel</h1>
-    <div class="lugar">📍 Provenza, El Poblado · Medellín, Colombia</div>
+    <div class="lugar">Provenza, El Poblado · Medellín, Colombia</div>
     <div class="tags">
       <span class="tag" data-lang="es">Hostal</span><span class="tag" data-lang="en">Hostel</span>
       <span class="tag" data-lang="es">Desde 2005</span><span class="tag" data-lang="en">Since 2005</span>
@@ -153,12 +152,12 @@
 
       <section class="bloque">
         <h2 data-lang="es">Requisitos</h2><h2 data-lang="en">Requirements</h2>
-        <div class="req">
-          <div><span class="i">🗣️</span><span data-lang="es">Inglés intermedio o español intermedio (se requiere uno de los dos)</span><span data-lang="en">Intermediate English or intermediate Spanish (one of them is required)</span></div>
-          <div><span class="i">🎂</span><span data-lang="es">Edad: de 18 a 50 años</span><span data-lang="en">Age: 18 to 50</span></div>
-          <div><span class="i">👫</span><span data-lang="es">Se aceptan parejas y amigos</span><span data-lang="en">Couples and friends accepted</span></div>
-          <div><span class="i">🌎</span><span data-lang="es">Sin restricción de región</span><span data-lang="en">No region restrictions</span></div>
-        </div>
+        <ul class="req">
+          <li><span data-lang="es">Inglés intermedio o español intermedio (se requiere uno de los dos)</span><span data-lang="en">Intermediate English or intermediate Spanish (one of them is required)</span></li>
+          <li><span data-lang="es">Edad: de 18 a 50 años</span><span data-lang="en">Age: 18 to 50</span></li>
+          <li><span data-lang="es">Se aceptan parejas y amigos</span><span data-lang="en">Couples and friends accepted</span></li>
+          <li><span data-lang="es">Sin restricción de región</span><span data-lang="en">No region restrictions</span></li>
+        </ul>
       </section>
     </div>
 
@@ -192,7 +191,8 @@
       <div><label><span data-lang="es">Llegada</span><span data-lang="en">Arrival</span> <i>*</i></label><input id="llegada" type="date"></div>
       <div><label><span data-lang="es">Salida</span><span data-lang="en">Departure</span> <i>*</i></label><input id="salida" type="date"></div>
       <div class="full"><label><span data-lang="es">Idiomas que hablas y nivel</span><span data-lang="en">Languages you speak and level</span> <i>*</i></label><input id="idiomas" maxlength="300" placeholder="Español nativo, English B2…"></div>
-      <div class="full"><label><span data-lang="es">Instagram, portafolio o perfil de Worldpackers (opcional)</span><span data-lang="en">Instagram, portfolio or Worldpackers profile (optional)</span></label><input id="enlace" type="url" maxlength="500" placeholder="https://"></div>
+      <div><label>Instagram <i>*</i></label><input id="instagram" maxlength="200" placeholder="@usuario" autocomplete="off"></div>
+      <div><label><span data-lang="es">Portafolio u otro enlace (opcional)</span><span data-lang="en">Portfolio or other link (optional)</span></label><input id="enlace" type="url" maxlength="300" placeholder="https://"></div>
       <div class="sep"><span data-lang="es">Preguntas de la vacante</span><span data-lang="en">Position questions</span></div>
       <div id="preguntas"></div>
       <div class="full check"><input type="checkbox" id="acepto"><label for="acepto" style="font-weight:400;margin:0"><span data-lang="es">Acepto que Casa Kiwi guarde estos datos para revisar mi postulación y contactarme.</span><span data-lang="en">I agree that Casa Kiwi stores this information to review my application and contact me.</span></label></div>
@@ -202,7 +202,7 @@
     </form>
   </div>
   <div class="ok" id="ok">
-    <h2 data-lang="es">¡Postulación enviada! 🥝</h2><h2 data-lang="en">Application sent! 🥝</h2>
+    <h2 data-lang="es">Postulación enviada</h2><h2 data-lang="en">Application sent</h2>
     <p data-lang="es">Para agilizar, escríbenos por WhatsApp diciendo que te postulaste por la web.</p>
     <p data-lang="en">To speed things up, message us on WhatsApp saying you applied on the website.</p>
     <a class="btn" id="waLink" href="https://wa.me/573105511437" target="_blank" rel="noopener">WhatsApp +57 310 551 1437</a>
@@ -335,41 +335,44 @@ function pintarGaleria(){
   $('galeria').innerHTML = FOTOS.slice(0,5).map((id,i)=>`<img src="${foto(id, i?600:1200)}" alt="Casa Kiwi Hostel" loading="${i?'lazy':'eager'}" data-foto>`).join('') +
     `<button class="verfotos" id="verFotos">${lang==='es'?'Ver todas las fotos':'Show all photos'}</button>`;
 }
+const limpio = s => s.replace(/\p{Extended_Pictographic}️?/gu,'').replace(/\s+/g,' ').trim();
 function pintarVacantes(){
+  const L = lang==='es';
   $('vacantes').innerHTML = VACANTES.map(v => `
     <button class="vac ${v.id===actual?'on':''}" data-v="${v.id}">
-      <span class="ico">${v.emoji}</span>
-      <span><b>${esc(t(v.titulo))}</b><small>${horas(v)} · ${lang==='es'?'mín.':'min.'} ${t(v.min)}</small></span>
+      <span><b>${esc(t(v.titulo))}</b><small>${horas(v)} · ${L?'mínimo':'minimum'} ${t(v.min)}</small></span>
+      <span class="flecha">›</span>
     </button>`).join('');
   const v = vac();
   $('detalle').innerHTML = `
-    <h3>${v.emoji} ${esc(t(v.titulo))}</h3>
+    <h3>${esc(t(v.titulo))}</h3>
     <div class="skills">${t(v.skills).map(s=>`<span>${esc(s)}</span>`).join('')}</div>
-    <p>${esc(t(v.desc))}</p>
+    <p>${esc(limpio(t(v.desc)))}</p>
     ${v.nota?`<div class="nota">${esc(t(v.nota))}</div>`:''}`;
-  $('latTitulo').textContent = `${v.emoji} ${t(v.titulo)}`;
+  $('latTitulo').textContent = t(v.titulo);
   $('latDatos').innerHTML = [
-    `⏱️ ${horas(v)}`,
-    `📅 ${lang==='es'?'Estadía mínima':'Minimum stay'}: ${t(v.min)}`,
-    `🛏️ ${v.privada ? (lang==='es'?'Habitación privada':'Private room') : (lang==='es'?'Habitación compartida':'Shared room')}`,
-    `🍳 ${lang==='es'?'Desayuno incluido':'Breakfast included'}`
-  ].map(x=>`<li>${esc(x)}</li>`).join('');
+    [L?'Horas':'Hours', L?`${v.h} por semana`:`${v.h} per week`],
+    [L?'Días libres':'Days off', L?`${v.libres} por semana`:`${v.libres} per week`],
+    [L?'Estadía mínima':'Minimum stay', t(v.min)],
+    [L?'Alojamiento':'Accommodation', v.privada ? (L?'Habitación privada':'Private room') : (L?'Habitación compartida':'Shared room')],
+    [L?'Comidas':'Meals', L?'Desayuno':'Breakfast']
+  ].map(([a,b])=>`<li><span>${esc(a)}</span>${esc(b)}</li>`).join('');
 }
 function pintarOferta(){
   const v = vac();
   $('oferta').innerHTML = OFERTA.map((o,i) => {
     const d = (i===0 && v.privada) ? {es:'Habitación privada',en:'Private room'} : o.d;
-    return `<div><span class="i">${o.i}</span><span><b>${esc(t(o.t))}</b><span>${esc(t(d))}</span></span></div>`;
+    return `<div><b>${esc(t(o.t))}</b><span>${esc(t(d))}</span></div>`;
   }).join('');
 }
 function pintarSelect(){
-  $('vacante').innerHTML = VACANTES.map(v => `<option value="${v.id}">${v.emoji} ${esc(t(v.titulo))}</option>`).join('');
+  $('vacante').innerHTML = VACANTES.map(v => `<option value="${v.id}">${esc(t(v.titulo))}</option>`).join('');
   $('vacante').value = actual;
 }
 function pintarPreguntas(){
   const v = vac();
   const previas = $('preguntas').dataset.v === v.id ? [...document.querySelectorAll('#preguntas textarea')].map(x=>x.value) : [];
-  $('formTitulo').textContent = `${lang==='es'?'Postularme':'Apply'} · ${v.emoji} ${t(v.titulo)}`;
+  $('formTitulo').textContent = `${lang==='es'?'Postularme':'Apply'} · ${t(v.titulo)}`;
   $('preguntas').innerHTML = v.preguntas.map((q,i)=>`<div><label>${esc(t(q))} <i>*</i></label><textarea data-i="${i}" maxlength="2000"></textarea></div>`).join('');
   document.querySelectorAll('#preguntas textarea').forEach((x,i)=>{ x.value = previas[i]||''; });
   $('preguntas').dataset.v = v.id;
@@ -403,21 +406,25 @@ $('form').addEventListener('submit', async e => {
   const L = lang==='es';
   const fallo = (m, el) => { err.innerHTML = `<div class="msg">${m}</div>`; if(el) el.focus(); };
   if($('website').value) return;
-  const obligatorios = ['nombre','apellido','pais','correo','telefono','llegada','salida','idiomas'].map($);
+  const obligatorios = ['nombre','apellido','pais','correo','telefono','instagram','llegada','salida','idiomas'].map($);
   const vacio = obligatorios.find(x => !x.value.trim()) || [...document.querySelectorAll('#preguntas textarea')].find(x=>!x.value.trim());
   if(vacio) return fallo(L?'Falta llenar un campo obligatorio.':'A required field is missing.', vacio);
   if(!/^\S+@\S+\.\S+$/.test($('correo').value.trim())) return fallo(L?'Revisa tu correo.':'Please check your email.', $('correo'));
   if(!/^\+\d[\d\s().-]{6,}$/.test($('telefono').value.trim())) return fallo(L?'Escribe tu WhatsApp con el código del país, empezando por +.':'Write your WhatsApp with the country code, starting with +.', $('telefono'));
+  const igTxt = $('instagram').value.trim();
+  const igUser = (igTxt.match(/instagram\.com\/([A-Za-z0-9._]+)/i) || [null, igTxt.replace(/^@/, '')])[1];
+  if(!/^[A-Za-z0-9._]{1,30}$/.test(igUser)) return fallo(L?'Escribe tu usuario de Instagram (por ejemplo @casakiwihostel) o el enlace a tu perfil.':'Write your Instagram username (e.g. @casakiwihostel) or your profile link.', $('instagram'));
   if($('salida').value <= $('llegada').value) return fallo(L?'La fecha de salida debe ser después de la llegada.':'Departure must be after arrival.', $('salida'));
   if(!$('acepto').checked) return fallo(L?'Debes aceptar el uso de tus datos.':'Please accept the data notice.');
 
   const v = vac();
   const respuestas = v.preguntas.map((q,i) => `• ${q.es}\n${document.querySelector(`#preguntas textarea[data-i="${i}"]`).value.trim()}`).join('\n\n');
-  const texto = `Postulación web · ${v.titulo.es}\nIdiomas: ${$('idiomas').value.trim()}\nIdioma del formulario: ${lang.toUpperCase()}\n\n${respuestas}`;
+  const portafolio = $('enlace').value.trim();
+  const texto = `Postulación web · ${v.titulo.es}\nInstagram: @${igUser}\n${portafolio?`Portafolio: ${portafolio}\n`:''}Idiomas: ${$('idiomas').value.trim()}\nIdioma del formulario: ${lang.toUpperCase()}\n\n${respuestas}`;
   const fila = {
     nombre: $('nombre').value.trim(), apellido: $('apellido').value.trim(),
     genero: $('genero').value || null, pais: $('pais').value.trim(),
-    plataforma: 'Web Casa Kiwi', enlace_perfil: $('enlace').value.trim() || null,
+    plataforma: 'Web Casa Kiwi', enlace_perfil: `https://instagram.com/${igUser}`,
     telefono: $('telefono').value.trim(), correo: $('correo').value.trim().toLowerCase(),
     perfil: v.area, fecha_llegada_tentativa: $('llegada').value, fecha_salida_tentativa: $('salida').value,
     etapa: 'contacto', proxima_accion: `Revisar postulación web: ${v.titulo.es}`,
